@@ -1,0 +1,6 @@
+# hasil build lokal dan cache Python, tidak perlu masuk repo
+dist/
+__pycache__/
+*.pyc
+# file rahasia tidak boleh di-commit
+.env
